@@ -58,6 +58,7 @@ permalink: /about/
       <li>神经记忆系统：neuroweave-cortex（锚点 + 扩散激活 + 睡眠巩固）</li>
       <li>OpenClaw / hermes-agent 等大型仓库贡献者（技能包与生态适配）</li>
       <li>AI 音频工具与多媒体生成 pipeline</li>
+      <li>DeepSeek Harness 生态：dsh-text-image 图文上下文压缩、codeidx 本地代码索引、Pi Studio</li>
     </ul>
   </section>
 </div>
@@ -120,11 +121,32 @@ permalink: /about/
     </ul>
     <p><a href="https://github.com/Thatgfsj-easyRep" target="_blank" rel="noopener">打开组织 ↗</a></p>
   </section>
+
+  <section class="about-card">
+    <h3><span>10</span>Tranquillitatis-Lab</h3>
+    <p class="about-card__meta">静海实验室 · DSH 上下文工程与 Agent 工具</p>
+    <ul>
+      <li>dsh-live-compact 边做边压、dsh-office-kit 办公套件、dsh-tool-activator 工具按需加载</li>
+      <li>dsh-penro-loop、dsh-benchmark 评测控制台、ops-ga / Evopt 优化实验、hydrogen-harness</li>
+      <li>codex-math-translations 数学文献翻译实验</li>
+    </ul>
+    <p><a href="https://github.com/Tranquillitatis-Lab" target="_blank" rel="noopener">打开组织 ↗</a></p>
+  </section>
+
+  <section class="about-card">
+    <h3><span>11</span>XXGCIELab</h3>
+    <p class="about-card__meta">信工实验室 · 新乡工程学院学生开发者组织</p>
+    <ul>
+      <li>校园工具：教务抢课、雨课堂协议端、OpenWrt 校园网认证、Flutter 校园应用</li>
+      <li>积分管理系统、移动应用协议逆向与自动化实践；多数仓库为校内私有</li>
+    </ul>
+    <p><a href="https://github.com/XXGCIELab" target="_blank" rel="noopener">打开组织 ↗</a></p>
+  </section>
 </div>
 
 ## 开源贡献
 
-<p>业余时间主要给常用仓库做精准维护与适配。下面这几个是近期比较有代表性的：</p>
+<p>业余时间主要给常用仓库做精准维护与适配，近期主要参与 T-Auto/dsh-ops、QiNuoTu/dsh-codeidx 等 DSH 生态仓库的协作维护。下面这几个是近期比较有代表性的：</p>
 
 {% include pr-list.html %}
 
@@ -135,14 +157,14 @@ permalink: /about/
 <p>欢迎通过 GitHub 联系我，讨论技术问题或开源合作。没有公开邮箱，站内也没有留言板——直接开 issue 或 PR 是最快的方式。</p>
 
 <ul>
-  <li>GitHub：<a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github.com/Thatgfsj</a></li>
-  <li>组织：<a href="https://github.com/Thatgfsj?tab=organizations" target="_blank" rel="noopener">github.com/Thatgfsj?tab=organizations</a></li>
+  <li>GitHub：<a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a></li>
+  <li>组织：<a href="https://github.com/{{ site.github_username }}?tab=organizations" target="_blank" rel="noopener">github.com/{{ site.github_username }}?tab=organizations</a></li>
   <li>本站：<a href="{{ '/feed.xml' | relative_url }}">RSS 订阅</a></li>
 </ul>
 
 ## 关于本站
 
-<p>这个站点用 <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a> 构建，部署在 <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a> 上，源码在 <a href="https://github.com/{{ site.repository }}" target="_blank" rel="noopener">thatgfsj.github.io</a>。</p>
+<p>这个站点用 <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a> 构建，部署在 <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a> 上，源码在 <a href="https://github.com/{{ site.repository }}" target="_blank" rel="noopener">{{ site.repository }}</a>。</p>
 
 <p class="colophon">
   设计：90s workstation 风格 · 暖灰纸面 + 琥珀色终端<br>
