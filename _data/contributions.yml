@@ -1,6 +1,38 @@
 # ============================
 # 近期 PR / 贡献记录（index 与 about 共用）
 # ============================
+- repo: T-Auto/dsh-ops
+  pr: "1296"
+  title: "chore(release): prepare 0.5.11"
+  date: "2026-12"
+  state: merged
+  note: "dsh-ops 0.5.11 发布"
+  url: https://github.com/T-Auto/dsh-ops/pull/1296
+
+- repo: T-Auto/dsh-ops
+  pr: "1285"
+  title: "feat(ops-ptc): streamline file tools, catalog setup and runtime feedback"
+  date: "2026-12"
+  state: merged
+  note: ""
+  url: https://github.com/T-Auto/dsh-ops/pull/1285
+
+- repo: T-Auto/dsh-ops
+  pr: "1260"
+  title: "fix(host): support DSH 0.2.3 through 0.3.0 in dsh-ops 0.5.9"
+  date: "2026-12"
+  state: merged
+  note: ""
+  url: https://github.com/T-Auto/dsh-ops/pull/1260
+
+- repo: QiNuoTu/dsh-codeidx
+  pr: "29"
+  title: "release: 发布 dsh-codeidx 0.2.1（引擎 v0.2.3）"
+  date: "2026-12"
+  state: merged
+  note: ""
+  url: https://github.com/QiNuoTu/dsh-codeidx/pull/29
+
 - repo: openclaw/openclaw
   pr: "69056"
   title: "fix(gateway): handle SIGUSR1 gracefully on Windows"

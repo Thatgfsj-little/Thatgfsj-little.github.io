@@ -1,11 +1,10 @@
 # ============================
 # 项目数据 — index / projects 共用
-# 数据核对：2026-11-04（gh api）
+# 数据核对：2026-12-28（gh api）
 #   featured: true 的项目会出现在首页；projects 页展示全量并分页（每页 10 条）
-#   收录口径：Thatgfsj 个人账号 + Thatgfsj-easyRep / Thatgfsj-minecraft / thatgfsj-dsh 组织；
-#             不含 fork、组织资料仓库（.github）、站点源码与个人资料仓库
-#             （Thatgfsj-contribs 仅有上游 fork 与自动生成的 demo，按此口径不收录）
-#   badge: 可选标记（旧版 / 已归档）
+#   收录口径：Thatgfsj-little 个人账号 + 历史条目（旧账号 Thatgfsj 与旧组织，原样保留）+
+#             Tranquillitatis-Lab 组织公开仓库；不含 fork、.github、站点源码、私有仓库与空仓库
+#   badge: 可选标记（旧版 / 已归档 / 组织项目）
 #   注意：条目数跨页时需同步新增 projects/page-N.md，否则最后一页会 404
 # ============================
 
@@ -28,8 +27,8 @@
 - name: "dsh-ops"
   url: "https://github.com/T-Auto/dsh-ops"
   lang: "TypeScript / Rust"
-  stars: 5141
-  stars_label: "5,141"
+  stars: 6594
+  stars_label: "6,594"
   featured: true
   desc: "DSH 底层操作工具插件：有界文件 / 文档工具，减少 Token 消耗与任务耗时。"
   desc_full: "DSH（DeepSeek Harness）底层操作工具插件：为 Agent 提供有界文件与文档工具，Native / PTC 双模式，核心用 TypeScript + Rust worker 实现，目标是在更少 Token 与更短时间内完成任务。"
@@ -45,7 +44,7 @@
 - name: "wangwenwrite-skill"
   url: "https://github.com/Thatgfsj-easyRep/wangwenwrite-skill"
   lang: "Markdown / Prompt"
-  stars: 11
+  stars: 10
   featured: true
   desc: "男频系统流网文全流程创作助手：选题、设定、大纲、章节、润色与发布适配。"
   desc_full: "面向 2024–2026 男频系统流网文的全流程创作助手：选题研判、系统设定、大纲撰写、章节创作、润色优化、平台发布适配，支持情绪值 / 躺平变强等新型系统。"
@@ -57,6 +56,40 @@
   featured: true
   desc: "校园网 Portal 认证自动登录：协议逆向 + Tauri 桌面壳 + 保活。"
   desc_full: "新乡工程学院校园网自动登录工具，防止断线并保持在线。协议逆向 + Tauri 桌面壳，配套 PowerShell 脚本；博客里有完整的 Portal 认证协议分析。"
+
+- name: "dsh-live-compact"
+  url: "https://github.com/Tranquillitatis-Lab/dsh-live-compact"
+  lang: "JavaScript"
+  stars: 592
+  badge: "组织项目"
+  featured: true
+  desc: "Tranquillitatis-Lab 的 DSH 上下文工程引擎「边做边压」：原位压缩已完成轮次并保住前缀缓存。"
+  desc_full: "Tranquillitatis-Lab（静海实验室）的 DSH 上下文压缩插件「边做边压 Live Compact」：L1 入站无损归档、L2 零模型本地小切、L3 按缓存经济学折叠阶段、L4 窗口压力刹车；压缩前先落盘备份并可回读原文，支持 Web 实时遥测与会话级 Freeze 暂停 / 禁用开关。MIT。"
+
+- name: "dsh-text-image"
+  url: "https://github.com/Thatgfsj-little/dsh-text-image"
+  lang: "JavaScript / Rust"
+  stars: 3
+  featured: true
+  desc: "DSH 中文图文上下文压缩：把摘要正文渲染成中文 PNG 交给视觉模型读取，原文始终可回退。"
+  desc_full: "面向 DeepSeek Harness 的中文图文上下文压缩插件：摘要模型声明支持图片时，把摘要正文渲染成中文 PNG（官方 DeepSeek 源 1176×1176，第三方或未知源 840×840），摘要 maxTokens 放大到 4.5 倍（基线 2048 → 9216），按服务来源分类缓存；能力未知、字体缺字或附件失败时回退原文。Rust 渲染器 + Node 插件，目标 DSH 0.3.0–0.4.0，附离线基准与 15 次官方缓存实测。MIT。"
+
+- name: "codeidx"
+  url: "https://github.com/Thatgfsj-little/codeidx"
+  lang: "Rust"
+  stars: 1
+  featured: true
+  desc: "给 AI 的本地代码索引 MCP 与给开发者的原生终端界面：RepoMap、关键词 / 语义检索与 LSP 定义引用。"
+  desc_full: "Rust 实现的本地代码索引引擎：MCP 服务（codeidx-mcp）与终端界面（codeidx-tui）共用同一引擎，支持 RepoMap、文件大纲、关键词与向量语义搜索 / 混合排序，并按需启动本机语言服务器查询定义和引用；挂载时在内存建索引、监听改动、卸载释放索引。支持 Godot 4 GDScript 符号索引与双向静态调用链，npm 提供 Linux / Windows / macOS 预编译子包。延续自 Thatgfsj/codeidx（原账号受限，同一作者迁移），最新 v0.2.3，GPL-3.0。"
+
+- name: "dsh-office-kit"
+  url: "https://github.com/Tranquillitatis-Lab/dsh-office-kit"
+  lang: "Python"
+  stars: 34
+  badge: "组织项目"
+  featured: true
+  desc: "Tranquillitatis-Lab 的 DSH 本地 Office 套件：Word / PDF / 演示文稿 / 电子表格读写、转换与预览标注。"
+  desc_full: "Tranquillitatis-Lab 为 DeepSeek Harness 提供的本地 Office 文档能力：Word（DOCX）、PDF、PPTX、XLSX 的创建、读取与编辑，支持公式、图表、样式与格式转换；可在侧边栏预览中吸附段落或框选区域、批量提交修改要求，并通过 Chip 关联会话。替代官方内置 Office 技能，保留 office_render / office_convert / office_recalculate 工具。MIT。"
 
 - name: "RouterMonitor"
   url: "https://github.com/Thatgfsj-easyRep/RouterMonitor"
@@ -110,7 +143,7 @@
 - name: "dsh-composer-assist"
   url: "https://github.com/thatgfsj-dsh/dsh-composer-assist"
   lang: "JavaScript"
-  stars: 0
+  stars: 1
   desc: "DSH 插件：根据当前对话预测下一条输入，支持草稿补全、提示词润色与 Tab 采用。"
   desc_full: "DSH 插件 dsh-composer-assist：上下文感知的输入预测——根据当前对话预测下一条消息，Tab 采用但不发送；同时支持输入草稿补全与提示词润色。"
 
@@ -131,35 +164,35 @@
 - name: "dsh-migrate"
   url: "https://github.com/thatgfsj-dsh/dsh-migrate"
   lang: "JavaScript"
-  stars: 1
+  stars: 2
   desc: "DSH 插件：把 DeepSeek Harness 安装打包成 zip，迁移到另一台电脑再释放。"
   desc_full: "DSH 插件：打包大肥鱼（export）/ 释放大肥鱼（import），把一份 DeepSeek Harness 安装迁移到另一台电脑。"
 
 - name: "dsh-xiangqi"
   url: "https://github.com/thatgfsj-dsh/dsh-xiangqi"
   lang: "JavaScript"
-  stars: 0
+  stars: 2
   desc: "DSH 插件：起一个对弈网站，人类用手机浏览器走子，Agent 用工具应战（象棋 / 五子棋 / 国际象棋）。"
   desc_full: "DSH 插件 dsh-xiangqi：在宿主进程里起独立对弈网站，人类用手机浏览器走子，Agent 通过 xiangqi_* / gomoku_* / chess_* 工具应战；支持长轮询刷新、自动唤醒 Agent、内网穿透、中文记谱与落子音效，零第三方依赖。"
 
 - name: "dsh-session-delete"
   url: "https://github.com/thatgfsj-dsh/dsh-session-delete"
   lang: "JavaScript"
-  stars: 1
+  stars: 2
   desc: "DSH 插件：全中文会话删除 + 回收站，侧栏行内删除、可还原或彻底删除。"
   desc_full: "DSH 插件 dsh-session-delete：在侧栏会话行直接删除会话，删除先进插件设置页的回收站，可还原或彻底删除；支持批量管理、运行中保护与子代理整树删除，界面全中文。"
 
 - name: "dsh-disable-pwsh"
   url: "https://github.com/thatgfsj-dsh/dsh-disable-pwsh"
   lang: "JavaScript"
-  stars: 0
+  stars: 1
   desc: "DSH 插件：无条件禁用 pwsh 工具，不挑平台 / 预设 / 会话，子代理同样生效。"
   desc_full: "DSH 插件 dsh-disable-pwsh：把 pwsh 工具从模型可见的工具目录里移除——不管 Linux、macOS 还是 Windows，也不管 standard / cordis / 自建预设；宿主平面与预设平面两层都管，异常自吞，不影响会话创建。"
 
 - name: "dsh-plugin-skills"
   url: "https://github.com/Thatgfsj/dsh-plugin-skills"
   lang: "JavaScript"
-  stars: 6
+  stars: 7
   desc: "DSH Agent Skills：如何构建 DSH 插件、如何编写 DSH 技能（对照 dsh 0.2.1-rc.2 验证）。"
   desc_full: "DSH（DeepSeek Harness）agent skills：讲解如何构建 DSH 插件、如何编写 DSH 技能，已对照 dsh 0.2.1-rc.2 验证；含 DSH 内部结构参考。"
 
@@ -278,7 +311,7 @@
 - name: "iching-oracle"
   url: "https://github.com/Thatgfsj-easyRep/iching-oracle"
   lang: "Kotlin"
-  stars: 0
+  stars: 1
   desc: "易经卜卦 Android 应用：六十四卦随机抽签，Kotlinx Serialization + Coroutines。"
   desc_full: "易经卜卦 Android 应用：从周易六十四卦随机抽签，可一键分享到 DeepSeek 求解读。"
 
@@ -385,7 +418,7 @@
 - name: "mc-mod-dev-skill"
   url: "https://github.com/Thatgfsj-minecraft/mc-mod-dev-skill"
   lang: "Skill"
-  stars: 0
+  stars: 1
   desc: "通用 Minecraft 模组开发技能包：先识别版本 / Loader / 映射，再按实际环境开发。"
   desc_full: "Thatgfsj-minecraft 的通用 Minecraft 模组开发技能包：要求 AI agent 先侦察 MC 版本、Mod Loader、映射体系、Java 版本与构建系统，再按项目实际环境开发、构建、测试与调试；已验证 Fabric / NeoForge 1.21.x。"
 
@@ -437,3 +470,73 @@
   stars: 0
   desc: "脚手架算法：为儿童设计的短视频推荐系统，对抗成瘾式推荐。"
   desc_full: "脚手架算法：专为儿童设计的短视频推荐系统，尝试对抗成瘾性设计、信息茧房与价值观侵蚀。"
+
+- name: "pi-studio"
+  url: "https://github.com/Thatgfsj-little/pi-studio"
+  lang: "Python"
+  stars: 0
+  desc: "Pi Studio：Linux 桌面端 Pi 配置管理与 1×1–4×4 多会话终端分屏启动器。"
+  desc_full: "将 Pi 的配置管理（模型、供应商、子代理、MCP、技能）与可并行启动的终端分屏整合在一个本机窗口的 Linux 桌面应用：支持获取供应商模型列表、1×1 至 4×4 独立 Pi 会话或普通终端、单格放大、焦点切换与会话重启；无需 Web 服务或 GNOME Shell 扩展，已在 Debian 13 / GNOME 48 验证。GPL-3.0-or-later，v0.1.0。"
+
+- name: "model-prompt-lab"
+  url: "https://github.com/Thatgfsj-little/model-prompt-lab"
+  lang: "Markdown / Prompt"
+  stars: 1
+  desc: "给 Agent 用的提示词实验室：用同一组任务对照基线与候选，为指定模型写专属提示词。"
+  desc_full: "面向 AI Agent 的提示词实验方法仓库：提供 SKILL.md 工作流、PROMPT_SKELETON.md 提示词骨架、30 道回归题（20 道开发题 + 10 道公开留出题）以及实验协议、题目契约、采集器设计和参考材料。强调先观察后写候选，用同一模型和采样设置对照基线与候选，先比正确性与硬约束，再比用量与耗时；目前不含 Python 请求器，也未发布真实模型实验结果。GPL-3.0-only。"
+
+- name: "dsh-tool-activator"
+  url: "https://github.com/Tranquillitatis-Lab/dsh-tool-activator"
+  lang: "TypeScript"
+  stars: 19
+  badge: "组织项目"
+  desc: "Tranquillitatis-Lab 的 DSH 工具按需加载插件：默认只加载基础工具，其余通过 activate_tools 激活。"
+  desc_full: "Tranquillitatis-Lab 为 DeepSeek Harness 提供的工具按需加载插件：默认只加载 read / glob / grep / write / edit / skill / ask_user_question / todo_write 等基础工具，其余工具通过 activate_tools 按需激活，模型只看到已安装工具的简述目录；支持工具组、MCP 分组与配置项。MIT。"
+
+- name: "dsh-penro-loop"
+  url: "https://github.com/Tranquillitatis-Lab/dsh-penro-loop"
+  lang: "TypeScript"
+  stars: 9
+  badge: "组织项目"
+  desc: "Penro Loop 的 DSH 社区适配版：按缓存经济学决定何时折叠上下文，支持原位摘要与原文回取。"
+  desc_full: "Tranquillitatis-Lab 中由 Nicholas023 适配的 Penro Loop DSH 版（Apache-2.0）：估计何时摘要旧工作更划算，保留当前请求可见，并把原始消息与大工具输出落盘供之后恢复；支持 latest / paper-v1 / experimental 三档预设与上下文地图。验证基准 DSH 0.3.0-rc.4，最新 1.1.0。"
+
+- name: "dsh-benchmark"
+  url: "https://github.com/Tranquillitatis-Lab/dsh-benchmark"
+  lang: "TypeScript"
+  stars: 1
+  badge: "组织项目"
+  desc: "Tranquillitatis-Lab 的 DSH 跨平台评测控制台：对比不同预设与插件的通过率、耗时、Token 用量与成本。"
+  desc_full: "DeepSeek Harness 桌面端跨平台评测控制台与自动化基准测试套件（Tauri 2 + React + Rust）：概览看板、环境与插件诊断、受保护的基准预设、1–3 并发跑任务、实时运行记录与失败重跑，并生成任务配对、Token、工具调用与人民币成本估算的 Markdown 报告。"
+
+- name: "ops-ga"
+  url: "https://github.com/Tranquillitatis-Lab/ops-ga"
+  lang: "JavaScript"
+  stars: 6
+  badge: "组织项目"
+  desc: "Tranquillitatis-Lab 的离线遗传优化框架：在隔离会话里按预算搜索并评估 OPS Agent 的提示词与工具接口。"
+  desc_full: "Tranquillitatis-Lab 面向 DSH OPS 工具型 Agent 的离线遗传优化框架：operations / interface / ptc / discovery 四条独立优化通道共用总预算账本，成对评估基线与候选，测试集留到 validate 才开放；用 mock 做测试与冒烟、用 DSH headless 事件记录真实 token 与验证结果，支持中断恢复与保守计费。不会向生产 DSH 添加优化器、裁判或常驻路由。"
+
+- name: "Evopt"
+  url: "https://github.com/Tranquillitatis-Lab/Evopt"
+  lang: "TypeScript"
+  stars: 0
+  badge: "组织项目"
+  desc: "Tranquillitatis-Lab 面向任意 Agent 的进化式优化：在预算内搜索更好的提示词与工具描述并保留验证证据。"
+  desc_full: "Evopt 为现有 Agent 搜索更好的提示词与工具描述，自带 Agent、带标签数据集、训练 / 验证 / 测试划分与花费上限，限定只能改动声明的组件并记录证据；提供 OpenAI、Claude、Gemini、Cursor 等 proposer 适配器（需自备价格与限额）。"
+
+- name: "hydrogen-harness"
+  url: "https://github.com/Tranquillitatis-Lab/hydrogen-harness"
+  lang: "TypeScript"
+  stars: 0
+  badge: "组织项目"
+  desc: "Antigravity CLI 的跨平台增强层：零内置工具壳、8 个 MCP 原语与缓存友好的 Live Compact。"
+  desc_full: "Tranquillitatis-Lab 面向官方 Antigravity CLI（agy）的跨平台去壳增强层（macOS / Windows / Linux）：不修改二进制、不拦截网络，经 Custom Agent + MCP + Hooks + ACP 提供零内置工具主 / 子 Agent 壳、8 个 Eager MCP 原语（fs_read / fs_glob / fs_grep / fs_patch / bash / agent_dispatch / agent_message / todo_write）、子 Agent 调度与原位 Live Compact 归档。v1.0.0。"
+
+- name: "codex-math-translations"
+  url: "https://github.com/Tranquillitatis-Lab/codex-math-translations"
+  lang: "TeX"
+  stars: 0
+  badge: "组织项目"
+  desc: "用 Codex 自动化翻译经典法语数学文献的尝试：SGA 1–7、FGA 等中文 XeLaTeX 工程与译注。"
+  desc_full: "Tranquillitatis-Lab 把 Grothendieck 等人的法语数学文献整理成可编辑中文 XeLaTeX 工程的尝试：收录 SGA 1–7、SGA 4½、FGA、LNM 1553 等译本与 PDF、术语表及疑点记录；仓库也保留真实使用过的提示词原文与 Codex 行为偏差记录，并明确标注译文尚未经人类仔细核对。"
