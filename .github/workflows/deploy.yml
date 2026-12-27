@@ -3,7 +3,7 @@ name: Deploy Jekyll to Pages
 
 on:
   push:
-    branches: ["master"]
+    branches: ["source-history"]
   workflow_dispatch:
 
 permissions:
